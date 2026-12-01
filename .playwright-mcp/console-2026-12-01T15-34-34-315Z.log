@@ -1,0 +1,22 @@
+[     851ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rahulshettyacademy.com/client/#/auth/login:1
+[   40972ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rahulshettyacademy.com/client/#/auth/register:1
+[   40972ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rahulshettyacademy.com/client/#/auth/register:1
+[   60734ms] [ERROR] ERROR TypeError: this.registerForm.value.occupation.setValue is not a function
+    at t.changeOcp (https://rahulshettyacademy.com/client/193.9a727f72e8b521135d18.js:1:32925)
+    at https://rahulshettyacademy.com/client/193.9a727f72e8b521135d18.js:1:8447
+    at jp (https://rahulshettyacademy.com/client/main.dbba2e40bc4eca584f08.js:1:101100)
+    at i (https://rahulshettyacademy.com/client/main.dbba2e40bc4eca584f08.js:1:101309)
+    at HTMLSelectElement.<anonymous> (https://rahulshettyacademy.com/client/main.dbba2e40bc4eca584f08.js:1:164154)
+    at v.invokeTask (https://rahulshettyacademy.com/client/polyfills.bd0c6ffd915d0ed70d31.js:1:7137)
+    at Object.onInvokeTask (https://rahulshettyacademy.com/client/main.dbba2e40bc4eca584f08.js:1:146255)
+    at v.invokeTask (https://rahulshettyacademy.com/client/polyfills.bd0c6ffd915d0ed70d31.js:1:7058)
+    at M.runTask (https://rahulshettyacademy.com/client/polyfills.bd0c6ffd915d0ed70d31.js:1:2532)
+    at m.invokeTask [as invoke] (https://rahulshettyacademy.com/client/polyfills.bd0c6ffd915d0ed70d31.js:1:8188) @ https://rahulshettyacademy.com/client/main.dbba2e40bc4eca584f08.js:1
+[   89376ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rahulshettyacademy.com/client/#/auth/login:1
+[  112803ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/435.11ebda32f57c8d490fa0.js:1
+[  112805ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/435.11ebda32f57c8d490fa0.js:1
+[  113092ms] [LOG] 0 @ https://rahulshettyacademy.com/client/135.95eb921e6931c00ece57.js:1
+[  113153ms] [LOG] 1 @ https://rahulshettyacademy.com/client/135.95eb921e6931c00ece57.js:1
+[  113228ms] [LOG] 2 @ https://rahulshettyacademy.com/client/135.95eb921e6931c00ece57.js:1

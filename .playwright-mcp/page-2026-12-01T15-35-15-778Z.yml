@@ -1,0 +1,103 @@
+- generic [ref=e69]:
+  - banner [ref=e70]:
+    - generic [ref=e71]:
+      - generic: Ecom
+      - generic [ref=e75]:
+        - link " dummywebsite@rahulshettyacademy.com" [ref=e77] [cursor=pointer]:
+          - /url: emailto:dummywebsite@rahulshettyacademy.com
+          - generic [ref=e78]: 
+          - text: dummywebsite@rahulshettyacademy.com
+        - generic [ref=e79]:
+          - link "" [ref=e80] [cursor=pointer]:
+            - /url: "#"
+          - link "" [ref=e82] [cursor=pointer]:
+            - /url: "#"
+          - link "" [ref=e84] [cursor=pointer]:
+            - /url: "#"
+          - link "" [ref=e86] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - heading "We Make Your Shopping Simple" [level=3]
+      - heading [level=1] [ref=e90]:
+        - text: Practice Website for
+        - emphasis [ref=e91]: Rahul Shetty Academy
+        - text: Students
+      - link "Register" [ref=e92] [cursor=pointer]:
+        - /url: "#/auth/register"
+    - generic [ref=e95]:
+      - heading "Register" [level=1] [ref=e96]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e100]:
+            - generic [ref=e101]: First Name
+            - textbox "First Name" [ref=e102]
+          - generic [ref=e104]:
+            - generic [ref=e105]: Last Name
+            - textbox "Last Name" [ref=e106]
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]: Email
+            - textbox "email@example.com" [ref=e110]
+          - generic [ref=e111]:
+            - generic [ref=e112]: Phone Number
+            - textbox "enter your number" [ref=e113]
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116]: Occupation
+            - combobox [ref=e117]:
+              - option "Choose your occupation" [disabled] [selected]
+              - option "Doctor"
+              - option "Student"
+              - option "Engineer"
+              - option "Scientist"
+          - generic [ref=e118]:
+            - generic [ref=e119]: Gender
+            - generic [ref=e120]:
+              - radio "Male" [ref=e121]
+              - text: Male
+            - generic [ref=e122]:
+              - radio "Female" [ref=e123]
+              - text: Female
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e126]: Password
+            - textbox "Passsword" [ref=e127]
+          - generic [ref=e128]:
+            - generic [ref=e129]: Confirm Password
+            - textbox "Confirm Password" [ref=e130]:
+              - /placeholder: Confirm Passsword
+        - generic [ref=e131]:
+          - checkbox [ref=e133]
+          - generic [ref=e134]: I am 18 year or Older
+        - button "Register" [ref=e135] [cursor=pointer]
+      - paragraph [ref=e136] [cursor=pointer]: Already have an account? Login here
+  - generic [ref=e137]:
+    - heading "Why People Choose Us?" [level=1] [ref=e140]
+    - generic [ref=e141]:
+      - generic [ref=e142]:
+        - generic [ref=e143]: 
+        - generic [ref=e145]:
+          - heading "3546540" [level=1]
+          - paragraph [ref=e146]: Successfull Orders
+      - generic [ref=e147]:
+        - generic [ref=e148]: 
+        - generic [ref=e150]:
+          - heading "37653" [level=1]
+          - paragraph [ref=e151]: Customers
+      - generic [ref=e152]:
+        - generic [ref=e153]: 
+        - generic [ref=e155]:
+          - heading "3243" [level=1]
+          - paragraph [ref=e156]: Sellers
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - generic [ref=e159]: 
+        - generic [ref=e161]:
+          - heading "4500+" [level=1]
+          - paragraph [ref=e162]: Daily Orders
+      - generic [ref=e163]:
+        - generic [ref=e164]: 
+        - generic [ref=e166]:
+          - heading "500+" [level=1]
+          - paragraph [ref=e167]: Daily New Customer Joining

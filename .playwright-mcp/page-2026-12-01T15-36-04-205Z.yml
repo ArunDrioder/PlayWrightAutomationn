@@ -1,0 +1,72 @@
+- generic [ref=e173]:
+  - banner [ref=e174]:
+    - generic [ref=e175]:
+      - generic: Ecom
+      - generic [ref=e179]:
+        - link " dummywebsite@rahulshettyacademy.com" [ref=e181] [cursor=pointer]:
+          - /url: emailto:dummywebsite@rahulshettyacademy.com
+          - generic [ref=e182]: 
+          - text: dummywebsite@rahulshettyacademy.com
+        - generic [ref=e183]:
+          - link "" [ref=e184] [cursor=pointer]:
+            - /url: "#"
+          - link "" [ref=e186] [cursor=pointer]:
+            - /url: "#"
+          - link "" [ref=e188] [cursor=pointer]:
+            - /url: "#"
+          - link "" [ref=e190] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e192]:
+    - generic [ref=e193]:
+      - heading "We Make Your Shopping Simple" [level=3]
+      - heading [level=1] [ref=e194]:
+        - text: Practice Website for
+        - emphasis [ref=e195]: Rahul Shetty Academy
+        - text: Students
+      - link "Register" [ref=e196] [cursor=pointer]:
+        - /url: "#/auth/register"
+    - generic [ref=e198]:
+      - paragraph [ref=e199]:
+        - generic [ref=e200]: Register to sign in with your personal account
+      - generic [ref=e201]:
+        - heading "Log in" [level=1] [ref=e202]
+        - generic [ref=e203]:
+          - generic [ref=e204]:
+            - generic [ref=e205]: Email
+            - textbox "email@example.com" [ref=e206]
+          - generic [ref=e207]:
+            - generic [ref=e208]: Password
+            - textbox "enter your passsword" [ref=e209]
+          - button "Login" [ref=e210] [cursor=pointer]
+        - link "Forgot password?" [ref=e211] [cursor=pointer]:
+          - /url: "#/auth/password-new"
+        - paragraph [ref=e212] [cursor=pointer]: Don't have an account? Register here
+  - generic [ref=e213]:
+    - heading "Why People Choose Us?" [level=1] [ref=e216]
+    - generic [ref=e217]:
+      - generic [ref=e218]:
+        - generic [ref=e219]: 
+        - generic [ref=e221]:
+          - heading "3546540" [level=1]
+          - paragraph [ref=e222]: Successfull Orders
+      - generic [ref=e223]:
+        - generic [ref=e224]: 
+        - generic [ref=e226]:
+          - heading "37653" [level=1]
+          - paragraph [ref=e227]: Customers
+      - generic [ref=e228]:
+        - generic [ref=e229]: 
+        - generic [ref=e231]:
+          - heading "3243" [level=1]
+          - paragraph [ref=e232]: Sellers
+    - generic [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e235]: 
+        - generic [ref=e237]:
+          - heading "4500+" [level=1]
+          - paragraph [ref=e238]: Daily Orders
+      - generic [ref=e239]:
+        - generic [ref=e240]: 
+        - generic [ref=e242]:
+          - heading "500+" [level=1]
+          - paragraph [ref=e243]: Daily New Customer Joining
