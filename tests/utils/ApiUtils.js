@@ -41,10 +41,8 @@ class ApiUtils
 
             const orderResponseJson = await orderResponse.json();
             console.log(orderResponseJson);
-            const orderId = orderResponseJson.orders[0];
-            response.orderId = orderId;
-            return response;
-
+             orderId = orderResponseJson.orders[0];
+    
 
 
 }}
