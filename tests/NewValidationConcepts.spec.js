@@ -37,3 +37,18 @@ test("Popup Validations", async ({page})=>
 
 
 })
+
+
+test.only("Screenshot & Visual comparison", async ({page})=>
+    
+{
+    await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
+    await expect(page.locator("#displayed-text")).toBeVisible();
+    await page.locator("#displayed-text").screenshot({path: 'partialScreenshot.png'});
+    await page.locator("#hide-textbox").click();
+    await page.screenshot({path: 'screenshot.png', fullPage:true});
+    
+    await expect(page.locator("#displayed-text")).toBeHidden();
+
+    
+});
