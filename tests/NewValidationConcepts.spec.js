@@ -39,7 +39,7 @@ test("Popup Validations", async ({page})=>
 })
 
 
-test.only("Screenshot & Visual comparison", async ({page})=>
+test("Screenshot & Visual comparison", async ({page})=>
     
 {
     await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
@@ -51,4 +51,21 @@ test.only("Screenshot & Visual comparison", async ({page})=>
     await expect(page.locator("#displayed-text")).toBeHidden();
 
     
+});
+
+test.only("Visual comparison", async ({page}) => {
+    await page.goto("https://www.rediff.com/");
+
+    await expect(page).toHaveScreenshot("landing.png", {
+        maxDiffPixels: 200,
+        mask: [
+            page.locator("#div_pc_adv_download_app"),
+            page.locator("#div_advt_right"),
+            page.locator(".div_widget_row"),
+            page.locator(".div_moneysmall"),
+            page.locator("#slider-wrapper"),
+            page.locator(".top_stories_container"),
+            page.locator("#lwidget_feed_scroller"),
+        ],
+    });
 });
